@@ -1,5 +1,19 @@
 [
   {
+    "id": "102467",
+    "status": "open",
+    "category": "Doors/Locks/Keys",
+    "subcategory": "Other",
+    "description": "The ADA Button on the external West door of the GBB is not working. I flipped the switch on and off on top of the door and it did not reset the button. Thanks!",
+    "update": "",
+    "closingComments": "",
+    "assignedTo": "Stephanie Lyons",
+    "closedOn": "",
+    "eventDate": "2026-12-03",
+    "lastSeen": "2026-12-03T16:35:49.375Z",
+    "created": "2026-12-03"
+  },
+  {
     "id": "102052",
     "status": "open",
     "category": "Moving & Delivery",
